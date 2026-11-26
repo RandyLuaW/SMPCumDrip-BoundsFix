@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.orig.bak
+.venv/
+dist/
+开发存档/
